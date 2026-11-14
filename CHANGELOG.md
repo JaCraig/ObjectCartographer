@@ -2,6 +2,29 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="4.4.0"></a>
+## [4.4.0](https://www.github.com/JaCraig/ObjectCartographer/releases/tag/v4.4.0) (2026-11-14)
+
+### Features
+
+* **frameworks:** target .NET 10 and 11 ([0c92c8c](https://www.github.com/JaCraig/ObjectCartographer/commit/0c92c8c304bdb95d817d4cff6ddd5a750360d067))
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([38700d2](https://www.github.com/JaCraig/ObjectCartographer/commit/38700d2484359be008502f690e6a6726abc33ab0))
+* Bump the dependencies group with 1 update ([e20c563](https://www.github.com/JaCraig/ObjectCartographer/commit/e20c563d67d7142b7104a289686b869a5a4f7ea3))
+
+### Other
+
+* Merge pull request #488 from JaCraig/dependabot/nuget/ObjectCartographer/dependencies-bfb49b253a ([cd13187](https://www.github.com/JaCraig/ObjectCartographer/commit/cd131875832c8480b496e11dd9222e051f10b710))
+* Merge pull request #489 from JaCraig/dependabot/nuget/ObjectCartographer.Tests/dependencies-b38859fd83 ([4bcac22](https://www.github.com/JaCraig/ObjectCartographer/commit/4bcac223be7d7860d8556f33ec14cfd21349f0b8))
+* Merge pull request #490 from JaCraig/dependabot/nuget/ObjectCartographer/dependencies-bfb49b253a ([78152ab](https://www.github.com/JaCraig/ObjectCartographer/commit/78152ab845e71c4a524b5acc92dc4b2f37dd9666))
+* Merge pull request #491 from JaCraig/dependabot/nuget/ObjectCartographer.Benchmarks/dependencies-df674fb2af ([f74b94d](https://www.github.com/JaCraig/ObjectCartographer/commit/f74b94d75576c1ed0f455d44be518539d34878bd))
+* Merge pull request #492 from JaCraig/dependabot/nuget/ObjectCartographer.Tests/dependencies-1ff2a48c6f ([f14882f](https://www.github.com/JaCraig/ObjectCartographer/commit/f14882fae6618f6de69383d44823b9bbdef860a2))
+* Bump Mecha.xUnit from 3.3.23 to 3.3.24 ([6ce5b74](https://www.github.com/JaCraig/ObjectCartographer/commit/6ce5b742e329f426697bd2f91de220f9489f9dd1))
+* Bump the dependencies group with 2 updates ([7c80483](https://www.github.com/JaCraig/ObjectCartographer/commit/7c80483ad213cb9296ea287790444333af586223))
+* Bump the dependencies group with 2 updates ([7b9129f](https://www.github.com/JaCraig/ObjectCartographer/commit/7b9129f7ed79f7c6c1f2584ea82415f6740caf79))
+
 <a name="4.3.12"></a>
 ## [4.3.12](https://www.github.com/JaCraig/ObjectCartographer/releases/tag/v4.3.12) (2026-11-08)
 
