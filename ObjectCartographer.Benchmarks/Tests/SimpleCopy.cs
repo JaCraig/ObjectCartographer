@@ -1,5 +1,4 @@
-﻿using AutoMapper;
-using BenchmarkDotNet.Attributes;
+﻿using BenchmarkDotNet.Attributes;
 using Mapster;
 using Microsoft.Extensions.DependencyInjection;
 using Nelibur.ObjectMapper;
@@ -9,16 +8,9 @@ namespace ObjectCartographer.Benchmarks
     [RankColumn, MemoryDiagnoser]
     public class SimpleCopy
     {
-        private IMapper AutoMapperMapper { get; set; }
         private TestClass Object1 { get; } = new TestClass();
         private TestClass2 Object2 { get; } = new TestClass2();
         private DataMapper ObjectCartographerMapper { get; set; }
-
-        [Benchmark]
-        public void AutoMapper()
-        {
-            _ = AutoMapperMapper.Map(Object1, Object2);
-        }
 
         [Benchmark]
         public void ByHand()
@@ -46,12 +38,6 @@ namespace ObjectCartographer.Benchmarks
             var Provider = new ServiceCollection().AddCanisterModules().BuildServiceProvider();
             ObjectCartographerMapper = Provider.GetService<DataMapper>();
             ObjectCartographerMapper.AutoMap<TestClass, TestClass2>();
-
-            var configuration = new MapperConfiguration(cfg =>
-            {
-                cfg.CreateMap<TestClass, TestClass2>();
-            }, null);
-            AutoMapperMapper = configuration.CreateMapper();
         }
 
         [Benchmark]
